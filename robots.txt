@@ -1,4 +1,4 @@
-# Orbit Planner: no crawling, indexing, archiving or AI use of any kind.
+# MissionSphere: no crawling, indexing, archiving or AI use of any kind.
 # The page is also gated in the browser: it can't be read without a person's press-and-hold.
 
 User-agent: *
